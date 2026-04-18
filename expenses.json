@@ -1,0 +1,12 @@
+[
+  {
+    "name": "kirana",
+    "amount": 5422.0,
+    "category": "Food"
+  },
+  {
+    "name": "food",
+    "amount": 55.0,
+    "category": "Other"
+  }
+]
